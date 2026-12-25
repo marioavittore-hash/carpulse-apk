@@ -1,11 +1,10 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
-  "url": "https://raw.githubusercontent.com/marioavittore-hash/carpulse-apk/main/Carpulse%202.4.apk",
-  "sha256": "6799ddfb89913249ef687ddcc8e854193921eecd73044101fc659cbce12b8e68",
+  "versionCode": 16,
+  "versionName": "2.5",
+  "url": "https://raw.githubusercontent.com/marioavittore-hash/carpulse-apk/main/Carpulse%202.5.apk",
+  "sha256": "ff36275a87bbf615cb53b0473f598ff02f5b4665334d55bf2de195a707780e7c",
   "liberado": [
-    "celular",
-    "carro"
+    "celular"
   ],
-  "notas": "Senha para desligar o rastreamento"
+  "notas": "Aviso do prazo do histórico"
 }
