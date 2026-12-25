@@ -4,7 +4,8 @@
   "url": "https://raw.githubusercontent.com/marioavittore-hash/carpulse-apk/main/Carpulse%202.7.apk",
   "sha256": "a6579bda3d8a38f2b15eebf2e5b6eb377d69877b51310199873a2e219a79f42b",
   "liberado": [
-    "celular"
+    "celular",
+    "carro"
   ],
   "notas": "Leitura do OBD do carro: motor ligado ou desligado, bateria e outros dados"
 }
