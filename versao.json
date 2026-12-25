@@ -1,11 +1,11 @@
 {
-  "versionCode": 18,
-  "versionName": "2.8",
-  "url": "https://raw.githubusercontent.com/marioavittore-hash/carpulse-apk/main/Carpulse%202.8.apk",
-  "sha256": "296699a1dac6fd37b055c341af2a6333a59aac797b0dfdb1d279dc34ea6771f7",
+  "versionCode": 19,
+  "versionName": "2.9",
+  "url": "https://raw.githubusercontent.com/marioavittore-hash/carpulse-apk/main/Carpulse%202.9.apk",
+  "sha256": "641f2f0e5d077331418b113a647a8384882bb52326e163f016c857c4b60098a2",
   "liberado": [
     "celular",
     "carro"
   ],
-  "notas": "Avisos de OBD desconectado e de bateria do carro fraca; reconexão mais firme"
+  "notas": "Possível roubo toca como alarme; avisos mais confiáveis à noite; o app se religa sozinho"
 }
