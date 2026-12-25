@@ -1,11 +1,10 @@
 {
-  "versionCode": 17,
-  "versionName": "2.7",
-  "url": "https://raw.githubusercontent.com/marioavittore-hash/carpulse-apk/main/Carpulse%202.7.apk",
-  "sha256": "a6579bda3d8a38f2b15eebf2e5b6eb377d69877b51310199873a2e219a79f42b",
+  "versionCode": 18,
+  "versionName": "2.8",
+  "url": "https://raw.githubusercontent.com/marioavittore-hash/carpulse-apk/main/Carpulse%202.8.apk",
+  "sha256": "296699a1dac6fd37b055c341af2a6333a59aac797b0dfdb1d279dc34ea6771f7",
   "liberado": [
-    "celular",
-    "carro"
+    "celular"
   ],
-  "notas": "Leitura do OBD do carro: motor ligado ou desligado, bateria e outros dados"
+  "notas": "Avisos de OBD desconectado e de bateria do carro fraca; reconexão mais firme"
 }
