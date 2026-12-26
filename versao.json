@@ -1,11 +1,10 @@
 {
-  "versionCode": 19,
-  "versionName": "2.9",
-  "url": "https://raw.githubusercontent.com/marioavittore-hash/carpulse-apk/main/Carpulse%202.9.apk",
-  "sha256": "641f2f0e5d077331418b113a647a8384882bb52326e163f016c857c4b60098a2",
+  "versionCode": 21,
+  "versionName": "2.9.2",
+  "url": "https://raw.githubusercontent.com/marioavittore-hash/carpulse-apk/main/Carpulse%202.9.2.apk",
+  "sha256": "24f534053289c410f7c9c8ae55a4befaf9b69783c9cc02f4b5563e16cb474b80",
   "liberado": [
-    "celular",
-    "carro"
+    "celular"
   ],
-  "notas": "Possível roubo toca como alarme; avisos mais confiáveis à noite; o app se religa sozinho"
+  "notas": "Possível roubo toca e vibra mesmo com o celular no silencioso"
 }
