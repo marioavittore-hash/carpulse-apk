@@ -1,11 +1,11 @@
 {
-  "versionCode": 21,
-  "versionName": "2.9.2",
-  "url": "https://raw.githubusercontent.com/marioavittore-hash/carpulse-apk/main/Carpulse%202.9.2.apk",
-  "sha256": "24f534053289c410f7c9c8ae55a4befaf9b69783c9cc02f4b5563e16cb474b80",
+  "versionCode": 22,
+  "versionName": "2.10",
+  "url": "https://raw.githubusercontent.com/marioavittore-hash/carpulse-apk/main/Carpulse%202.10.apk",
+  "sha256": "1e6885238f95c68fc7f9f7e0d3ec5562a70cba12e754180c2a262a11a764e1ff",
   "liberado": [
     "celular",
     "carro"
   ],
-  "notas": "Possível roubo toca e vibra mesmo com o celular no silencioso"
+  "notas": "Bluetooth automático no modo carro e botão do painel em destaque"
 }
