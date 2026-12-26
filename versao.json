@@ -1,11 +1,11 @@
 {
-  "versionCode": 22,
-  "versionName": "2.10",
-  "url": "https://raw.githubusercontent.com/marioavittore-hash/carpulse-apk/main/Carpulse%202.10.apk",
-  "sha256": "1e6885238f95c68fc7f9f7e0d3ec5562a70cba12e754180c2a262a11a764e1ff",
+  "versionCode": 23,
+  "versionName": "2.11",
+  "url": "https://raw.githubusercontent.com/marioavittore-hash/carpulse-apk/main/Carpulse%202.11.apk",
+  "sha256": "52139b43d2b06a811884a178f9e4983f09abe02970df19375dc8132609b41446",
   "liberado": [
     "celular",
     "carro"
   ],
-  "notas": "Bluetooth automático no modo carro e botão do painel em destaque"
+  "notas": "Tablet gasta menos bateria com o carro parado: verifica a posição a cada 2 min e volta aos 20 s ao notar movimento. Chave do Bluetooth do tablet também no painel, em Ajustes."
 }
