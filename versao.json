@@ -4,7 +4,8 @@
   "url": "https://raw.githubusercontent.com/marioavittore-hash/carpulse-apk/main/Carpulse%202.9.2.apk",
   "sha256": "24f534053289c410f7c9c8ae55a4befaf9b69783c9cc02f4b5563e16cb474b80",
   "liberado": [
-    "celular"
+    "celular",
+    "carro"
   ],
   "notas": "Possível roubo toca e vibra mesmo com o celular no silencioso"
 }
