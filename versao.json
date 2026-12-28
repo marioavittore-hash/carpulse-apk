@@ -1,11 +1,11 @@
 {
-  "versionCode": 24,
-  "versionName": "2.12",
-  "url": "https://raw.githubusercontent.com/marioavittore-hash/carpulse-apk/main/Carpulse%202.12.apk",
-  "sha256": "05540f3da337e1e5501f75174a11d9b10a9a914e71a7bdf4ea373dc33b53d362",
+  "versionCode": 25,
+  "versionName": "2.13",
+  "url": "https://raw.githubusercontent.com/marioavittore-hash/carpulse-apk/main/Carpulse%202.13.apk",
+  "sha256": "0fa62aae2f04b869821547daab3bceb4b8ec7fc6d0e760bed7d5dd32202037fb",
   "liberado": [
     "celular",
     "carro"
   ],
-  "notas": "GPS funciona com a economia de energia ligada: chave nova no app e no painel (vem desligada). Parado com Wi-Fi, usa a rede em vez do GPS. Menos gasto com o carro parado."
+  "notas": "Escolha o som dos alertas no modo celular: despertador, sirene, bipe, sino, toque suave, notificação ou só vibração. Nada muda até você escolher."
 }
