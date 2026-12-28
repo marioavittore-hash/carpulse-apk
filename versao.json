@@ -1,11 +1,11 @@
 {
-  "versionCode": 26,
-  "versionName": "2.14",
-  "url": "https://raw.githubusercontent.com/marioavittore-hash/carpulse-apk/main/Carpulse%202.14.apk",
-  "sha256": "75b90cd40eb97d22b272d774c46b604e4bc37cc3a4821dd9ed1a55dd4fab1e54",
+  "versionCode": 27,
+  "versionName": "2.15",
+  "url": "https://raw.githubusercontent.com/marioavittore-hash/carpulse-apk/main/Carpulse%202.15.apk",
+  "sha256": "b35669bac0be3baf8cdf8ef90c4e3b6f823882fc5a43d4f77669edcfed3b5c34",
   "liberado": [
     "celular",
     "carro"
   ],
-  "notas": "Escolha quanto tempo o alerta toca e se os outros avisos tocam no silencioso. Ao sair de um local, chega um aviso só em vez de dois."
+  "notas": "Visual novo, com abas Início e Ajustes. A duração dos alertas agora é digitada em segundos, ou uma vez."
 }
