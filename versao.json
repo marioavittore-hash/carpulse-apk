@@ -1,11 +1,11 @@
 {
-  "versionCode": 23,
-  "versionName": "2.11",
-  "url": "https://raw.githubusercontent.com/marioavittore-hash/carpulse-apk/main/Carpulse%202.11.apk",
-  "sha256": "52139b43d2b06a811884a178f9e4983f09abe02970df19375dc8132609b41446",
+  "versionCode": 24,
+  "versionName": "2.12",
+  "url": "https://raw.githubusercontent.com/marioavittore-hash/carpulse-apk/main/Carpulse%202.12.apk",
+  "sha256": "05540f3da337e1e5501f75174a11d9b10a9a914e71a7bdf4ea373dc33b53d362",
   "liberado": [
     "celular",
     "carro"
   ],
-  "notas": "Tablet gasta menos bateria com o carro parado: verifica a posição a cada 2 min e volta aos 20 s ao notar movimento. Chave do Bluetooth do tablet também no painel, em Ajustes."
+  "notas": "GPS funciona com a economia de energia ligada: chave nova no app e no painel (vem desligada). Parado com Wi-Fi, usa a rede em vez do GPS. Menos gasto com o carro parado."
 }
