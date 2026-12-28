@@ -1,11 +1,11 @@
 {
-  "versionCode": 25,
-  "versionName": "2.13",
-  "url": "https://raw.githubusercontent.com/marioavittore-hash/carpulse-apk/main/Carpulse%202.13.apk",
-  "sha256": "0fa62aae2f04b869821547daab3bceb4b8ec7fc6d0e760bed7d5dd32202037fb",
+  "versionCode": 26,
+  "versionName": "2.14",
+  "url": "https://raw.githubusercontent.com/marioavittore-hash/carpulse-apk/main/Carpulse%202.14.apk",
+  "sha256": "75b90cd40eb97d22b272d774c46b604e4bc37cc3a4821dd9ed1a55dd4fab1e54",
   "liberado": [
     "celular",
     "carro"
   ],
-  "notas": "Escolha o som dos alertas no modo celular: despertador, sirene, bipe, sino, toque suave, notificação ou só vibração. Nada muda até você escolher."
+  "notas": "Escolha quanto tempo o alerta toca e se os outros avisos tocam no silencioso. Ao sair de um local, chega um aviso só em vez de dois."
 }
