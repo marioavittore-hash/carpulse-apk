@@ -1,11 +1,11 @@
 {
-  "versionCode": 27,
-  "versionName": "2.15",
-  "url": "https://raw.githubusercontent.com/marioavittore-hash/carpulse-apk/main/Carpulse%202.15.apk",
-  "sha256": "b35669bac0be3baf8cdf8ef90c4e3b6f823882fc5a43d4f77669edcfed3b5c34",
+  "versionCode": 28,
+  "versionName": "2.17",
+  "url": "https://raw.githubusercontent.com/marioavittore-hash/carpulse-apk/main/Carpulse%202.17.apk",
+  "sha256": "f3a98791bb5d82cb4c4dc96824a1998d87aaec69b1afc51fefa0e48274ce3c18",
   "liberado": [
     "celular",
     "carro"
   ],
-  "notas": "Visual novo, com abas Início e Ajustes. A duração dos alertas agora é digitada em segundos, ou uma vez."
+  "notas": "Bateria do tablet gravada em cada ponto, para aparecer no Relatório do painel. Não gasta mais bateria."
 }
